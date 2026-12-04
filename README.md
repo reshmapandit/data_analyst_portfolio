@@ -44,11 +44,10 @@ with reproducible code and stakeholder-ready outputs.
 
 ---
 
-## Background
-- PhD in Cancer Genetics, University of Mumbai
+## Educational Background
+- PhD in Applied Biology (Cancer Genetics), University of Mumbai
 - LSE Data Analytics Career Accelerator (2025–2026)
-- ClinGen Volunteer Curator — Gene-Disease Validity (GCEP)
-- DataKind UK Volunteer
+
 
 ## Contact
 [LinkedIn](https://www.linkedin.com/in/rpandit-ox/)
